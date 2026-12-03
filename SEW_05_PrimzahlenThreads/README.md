@@ -4,7 +4,7 @@ Die Visual-Studio-Solution `PrimzahlenThreads.sln` enthält das .NET-8-Konsolenp
 
 ## Bauen und starten
 
-Im Ordner `PrimzahlenThreads` ausführen:
+Im Ordner `SEW_05_PrimzahlenThreads` ausführen:
 
 ```sh
 dotnet build PrimzahlenThreads.sln -c Release
